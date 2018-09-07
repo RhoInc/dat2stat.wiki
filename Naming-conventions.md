@@ -24,7 +24,7 @@
 |             | upper_CL|  |
 |             | t_ratio||
 |             | p_value|   |
-|  contrast()  | estimate |  |
+|  contrast() / comp  | estimate |  |
 |             | SE  |   |
 |             | df|   |
 |             | lower_CL|  |
