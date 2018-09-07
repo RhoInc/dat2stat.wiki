@@ -1,5 +1,20 @@
 | Procedure  | Original value name | Modified value name|
 | ------------- | ------------- | ------------- |
+|  skim()  | complete|  |
+|             | missing |   |
+|             | n|   |
+|             | min|   |
+|             | max|   |
+|             | n_unique |   |
+|             | top_counts|   |
+|             | ordered|   |
+|             | mean|  |
+|             | sd ||
+|             | p0 ||
+|             | p25|  |
+|             | p50||
+|             | p75|   |
+|             | p100|   |
 |  emmeans()  | estimate |  |
 |             | SE  |   |
 |             | df|   |
