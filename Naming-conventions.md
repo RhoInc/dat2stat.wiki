@@ -19,17 +19,17 @@
 |             | SE  |   |
 |             | df|   |
 |             | lower_CL|  |
-|             | asymp.lower_CL ||
-|             | asymp.upper_CL ||
 |             | upper_CL|  |
+|             | asymp.LCL ||
+|             | asymp.UCL ||
 |             | t_ratio||
 |             | p_value|   |
 |  contrast() / comp  | estimate |  |
 |             | SE  |   |
 |             | df|   |
 |             | lower_CL|  |
-|             | asymp.lower_CL ||
-|             | asymp.upper_CL ||
+|             | asymp.LCL ||
 |             | upper_CL|  |
+|             | asymp.UCL ||
 |             | t_ratio||
 |             | p_value|   |
