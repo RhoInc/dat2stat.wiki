@@ -1,6 +1,6 @@
-| Procedure  | Original value name | Modified value name|
+| Procedure / Object name | Original value name | Modified value name|
 | ------------- | ------------- | ------------- |
-|  skim()  | complete|  |
+|  skim() / summ  | complete|  |
 |             | missing |   |
 |             | n|   |
 |             | min|   |
