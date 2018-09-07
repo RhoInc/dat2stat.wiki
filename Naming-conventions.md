@@ -1,11 +1,20 @@
 | Procedure  | Original value name | Modified value name|
 | ------------- | ------------- | ------------- |
-|  emmeans()  | estimate | Content Cell  |
-|             | SE  | Content Cell  |
-|             | df| Content Cell  |
-|             | lower_CL| Content Cell  |
+|  emmeans()  | estimate |  |
+|             | SE  |   |
+|             | df|   |
+|             | lower_CL|  |
 |             | asymp.lower_CL ||
 |             | asymp.upper_CL ||
-|             | upper_CL| Content Cell  |
-|             | t_ratio| Content Cell  |
-|             | p_value| Content Cell  |
+|             | upper_CL|  |
+|             | t_ratio||
+|             | p_value|   |
+|  contrast()  | estimate |  |
+|             | SE  |   |
+|             | df|   |
+|             | lower_CL|  |
+|             | asymp.lower_CL ||
+|             | asymp.upper_CL ||
+|             | upper_CL|  |
+|             | t_ratio||
+|             | p_value|   |
