@@ -24,7 +24,9 @@
 |             | asymp.UCL ||
 |             | t_ratio||
 |             | p_value|   |
-|  contrast() / comp  | estimate |  |
+|  contrast() / comp  | contrast |  |
+|             | ratio|  |
+|             | estimate |  |
 |             | SE  |   |
 |             | df|   |
 |             | lower_CL|  |
